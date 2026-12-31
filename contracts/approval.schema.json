@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Approval decision command",
+  "type": "object",
+  "properties": {
+    "commandId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "gateId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expectedProjectRevision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expectedPolicyRevision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expectedArtifactHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "decision": {
+      "enum": [
+        "approve",
+        "reject",
+        "revise"
+      ]
+    },
+    "feedback": {
+      "type": "string",
+      "maxLength": 10000
+    }
+  },
+  "required": [
+    "commandId",
+    "gateId",
+    "expectedProjectRevision",
+    "expectedPolicyRevision",
+    "expectedArtifactHash",
+    "decision"
+  ],
+  "additionalProperties": false
+}

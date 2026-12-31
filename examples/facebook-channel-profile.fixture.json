@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "kind": "channel-profile",
+  "recordId": "demo-channel-profile",
+  "channelId": "demo-channel",
+  "channelRevision": "r1",
+  "projectId": null,
+  "projectRevision": null,
+  "stageId": null,
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "displayName": "Kênh giả lập hình học",
+    "locale": "vi-VN",
+    "market": "VN",
+    "goal": "Giải thích toán trực quan",
+    "brandVoice": "Rõ ràng, tò mò",
+    "identity": "Hình học màu sắc nguyên bản",
+    "contentPromise": "Khám phá quy luật",
+    "constraints": [
+      "Không bịa fact"
+    ],
+    "audienceSegments": [
+      {
+        "id": "a1",
+        "description": "Học sinh quan tâm hình học (giả thuyết)",
+        "needs": [
+          "Ví dụ trực quan"
+        ],
+        "interests": [
+          "Toán"
+        ],
+        "evidenceStatus": "hypothesis",
+        "evidenceHashes": [],
+        "asOf": null
+      }
+    ],
+    "topicClusters": [
+      {
+        "id": "cluster1",
+        "name": "Hình học",
+        "audienceIds": [
+          "a1"
+        ],
+        "primaryPack": "mathematics",
+        "value": "Giải thích nguyên lý",
+        "subtopics": [
+          "Pitago",
+          "Diện tích"
+        ]
+      }
+    ],
+    "confirmedByUser": false
+  }
+}

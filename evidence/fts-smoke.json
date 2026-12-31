@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "scope": "synthetic local lexical search & deletion only",
+  "sqliteVersion": "3.55.0",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "rows": 3,
+  "isolation": true,
+  "delete": true,
+  "elapsedMs": 11.679,
+  "limitations": "Python SQLite build only; not pinned Windows Electron driver, semantic originality or performance benchmark"
+}

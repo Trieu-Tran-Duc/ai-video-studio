@@ -1,0 +1,9 @@
+PASS 14 schemas, 26 fixtures
+PASS 37 roles, 13 stages
+PASS 11 agent + 9 manual skill frontmatter (static only)
+PASS 59 task routes and 21 repository cards
+PASS named task contract/evidence paths
+PASS 11 domain/format cards + Facebook platform pack
+PASS all 6 Facebook record kinds have fixture
+PASS relative Markdown links
+PASS reading-view fixture compatibility, canonical v2 and prepublication scope

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "kind": "readiness-report",
+  "recordId": "demo-readiness-report",
+  "channelId": "demo-channel",
+  "channelRevision": "r1",
+  "projectId": "demo-project",
+  "projectRevision": "r1",
+  "stageId": "render",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "phase": "final",
+    "targetHash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "videoHash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "policyHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "originManifestHash": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "publicationKitHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "localStatus": "review-required",
+    "checks": [
+      {
+        "code": "CLAIMS",
+        "status": "unknown",
+        "evidenceHashes": [],
+        "reason": "Fixture missing actual evidence"
+      },
+      {
+        "code": "LOCKED_CONTENT",
+        "status": "unknown",
+        "evidenceHashes": [],
+        "reason": "Fixture missing actual evidence"
+      },
+      {
+        "code": "RIGHTS",
+        "status": "unknown",
+        "evidenceHashes": [],
+        "reason": "Fixture missing actual evidence"
+      },
+      {
+        "code": "ORIGIN",
+        "status": "unknown",
+        "evidenceHashes": [],
+        "reason": "Fixture missing actual evidence"
+      },
+      {
+        "code": "DISCLOSURE",
+        "status": "unknown",
+        "evidenceHashes": [],
+        "reason": "Fixture missing actual evidence"
+      },
+      {
+        "code": "POLICY",
+        "status": "unknown",
+        "evidenceHashes": [],
+        "reason": "Fixture missing actual evidence"
+      },
+      {
+        "code": "METADATA",
+        "status": "unknown",
+        "evidenceHashes": [],
+        "reason": "Fixture missing actual evidence"
+      },
+      {
+        "code": "TECHNICAL",
+        "status": "unknown",
+        "evidenceHashes": [],
+        "reason": "Fixture missing actual evidence"
+      },
+      {
+        "code": "ACCESSIBILITY",
+        "status": "unknown",
+        "evidenceHashes": [],
+        "reason": "Fixture missing actual evidence"
+      },
+      {
+        "code": "NO_SPAM",
+        "status": "unknown",
+        "evidenceHashes": [],
+        "reason": "Fixture missing actual evidence"
+      }
+    ],
+    "rubricVersion": "fb-r32-v1",
+    "dimensions": [],
+    "limitations": "No readiness pass claimed",
+    "platformEligibility": "not-assessed",
+    "trendSnapshotHashes": [],
+    "trendCoverage": "unavailable"
+  }
+}

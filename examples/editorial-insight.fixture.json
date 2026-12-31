@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "kind": "insight",
+  "artifactId": "fixture-insight",
+  "projectId": "fixture",
+  "projectRevision": "r1",
+  "stageId": "research",
+  "roleId": "insight-analyst",
+  "taskId": "fixture-task",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "items": [
+      {
+        "id": "i1",
+        "question": "Vì sao?",
+        "insight": "Thử hình học trực quan",
+        "claimIds": [
+          "c1"
+        ],
+        "counterpoint": null,
+        "uncertainty": "giả thuyết",
+        "classification": "hypothesis"
+      }
+    ]
+  }
+}

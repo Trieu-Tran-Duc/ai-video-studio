@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ContextReceipt host-owned v1",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "projectId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "projectRevision": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "assignmentRevision": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "taskId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "attemptId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "model": {
+      "type": "object",
+      "properties": {
+        "provider": {
+          "enum": [
+            "anthropic",
+            "openai"
+          ]
+        },
+        "transport": {
+          "enum": [
+            "anthropic-messages",
+            "claude-agent-sdk",
+            "openai-responses",
+            "codex-sdk",
+            "codex-app-server",
+            "openai-media"
+          ]
+        },
+        "accountId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+        },
+        "modelId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        }
+      },
+      "required": [
+        "provider",
+        "transport",
+        "accountId",
+        "modelId"
+      ],
+      "additionalProperties": false
+    },
+    "selectorVersion": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "promptHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "schemaHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "policyHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "inputHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "included": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "artifactHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "mandatory": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "artifactHash",
+          "locator",
+          "mandatory"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 1024
+    },
+    "omitted": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "artifactHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          }
+        },
+        "required": [
+          "artifactHash",
+          "locator",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 1024
+    },
+    "contextWindow": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "inputUpper": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "countSource": {
+      "enum": [
+        "provider-count",
+        "conservative-estimate",
+        "unavailable"
+      ]
+    },
+    "reservedOutput": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reservedOverhead": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "decision": {
+      "enum": [
+        "ready",
+        "blocked"
+      ]
+    },
+    "packHashes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      },
+      "uniqueItems": true,
+      "maxItems": 16
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "projectId",
+    "projectRevision",
+    "assignmentRevision",
+    "taskId",
+    "attemptId",
+    "model",
+    "selectorVersion",
+    "promptHash",
+    "schemaHash",
+    "policyHash",
+    "inputHash",
+    "included",
+    "omitted",
+    "contextWindow",
+    "inputUpper",
+    "countSource",
+    "reservedOutput",
+    "reservedOverhead",
+    "decision",
+    "packHashes"
+  ],
+  "additionalProperties": false
+}

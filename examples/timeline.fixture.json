@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "kind": "timeline",
+  "artifactId": "edl1",
+  "projectId": "fixture",
+  "projectRevision": "r1",
+  "stageId": "editing",
+  "roleId": "video-editor",
+  "taskId": "task-demo",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  ],
+  "payload": {
+    "fps": 30,
+    "totalFrames": 180,
+    "video": [
+      {
+        "id": "clip1",
+        "asset": {
+          "id": "s1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "sourceInFrame": 0,
+        "startFrame": 0,
+        "durationFrames": 90
+      },
+      {
+        "id": "clip2",
+        "asset": {
+          "id": "s2",
+          "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "sourceInFrame": 0,
+        "startFrame": 90,
+        "durationFrames": 90
+      }
+    ],
+    "audio": [],
+    "captions": []
+  }
+}

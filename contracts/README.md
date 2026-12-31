@@ -1,0 +1,10 @@
+# Contracts v1 (studio-owned)
+JSON Schema Draft 2020-12 and TypeScript interfaces are proposed internal APIs; no upstream SDK guarantee. Validate data at boundaries plus semantic checks that JSON Schema cannot enforce: duplicate IDs, model transport/account capability/entitlement, active roles all explicitly selected & confirmed, exact selected model per request and immutable revision, distinct fallback, candidate counts ≤ pool, confirmed budget/mode, progress done≤total, usage subset containment/non-duplication, valid DAG, artifact rights, frame overlap rules, revision and gate CAS. Missing provider fields remain null. Project/assignment draft intentionally allows unassigned state; workflow launch rejects it. No credentials or actual model IDs in fixtures. SQL starter DDL tested in-memory only; build proper migrations and application transactions in M1. Keep TS runtime Zod and schemas in sync, generate one from authoritative source in implementation. 
+
+R2 bổ sung artifact, visual-scene, task-plan và repo-audit. [Contract boundary](../docs/CONTRACTS.md) là canonical semantic/gate requirements; [roles.tsv](../docs/roles.tsv) là role routing. Người dùng/host gắn định danh, worker verify; LLM không tự ghi evidence, approval, usage, SQL hoặc output media.
+
+R3: editorial.schema.json: 8 adjunct kinds (v2); stage-bundle.schema.json: exact lock manifest; editorial.ts: internal data/IPC interfaces. [EDITORIAL_CONTRACTS](../docs/EDITORIAL_CONTRACTS.md) semantic/approval rules.
+
+R3.2 facebook.schema.json 6 record kinds (v2) + facebook.ts, additive optional channelSelection in project and platformArtifactHashes/channelProfileHash in stage-bundle, event channel metadata. [FACEBOOK_READINESS](../docs/FACEBOOK_READINESS.md) semantic rules, no migration of historical approvals. 
+
+R3.2 context.schema.json/context.ts define host ContextReceipt; event/TaskManifest optional additive ref, required semantic before new runtime dispatch. Full schemas canonical; compiler projections reading-only.

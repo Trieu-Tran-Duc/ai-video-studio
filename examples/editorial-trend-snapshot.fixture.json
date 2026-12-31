@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "kind": "trend-snapshot",
+  "artifactId": "fixture-trend-snapshot",
+  "projectId": "fixture",
+  "projectRevision": "r1",
+  "stageId": "research",
+  "roleId": "researcher",
+  "taskId": "fixture-task",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "scope": "Fixture empty sample",
+    "market": "VN",
+    "locale": "vi-VN",
+    "platform": "facebook",
+    "windowStart": "2026-12-31T00:00:00Z",
+    "windowEnd": "2027-01-01T00:00:00Z",
+    "sampleSize": 0,
+    "coverage": "unavailable",
+    "sourceRefs": [],
+    "observations": [],
+    "limitations": "No actual market observation",
+    "sourceScope": "public-aggregate"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "kind": "publication-kit",
+  "recordId": "demo-publication-kit",
+  "channelId": "demo-channel",
+  "channelRevision": "r1",
+  "projectId": "demo-project",
+  "projectRevision": "r1",
+  "stageId": "script",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "phase": "draft",
+    "exportHash": null,
+    "rendition": null,
+    "title": "Ba hình vuông",
+    "caption": "Khám phá một quy luật hình học trong ví dụ minh họa.",
+    "hashtags": [
+      "toanhoc"
+    ],
+    "claimIds": [],
+    "sourceAttribution": [],
+    "thumbnailCandidates": [],
+    "selectedThumbnailId": null,
+    "captionAssetHash": null,
+    "disclosureStatus": "unknown",
+    "disclosureNote": "Cần kiểm tra khi có media cuối",
+    "originManifestHash": null,
+    "policyHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "visibility": "unknown",
+    "suggestedPostAt": null,
+    "timezone": null
+  }
+}

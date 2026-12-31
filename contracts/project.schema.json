@@ -1,0 +1,351 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project draft or configured",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "projectId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "locale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "topic",
+            "script"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "preserveScript": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "text",
+        "preserveScript"
+      ],
+      "additionalProperties": false
+    },
+    "genre": {
+      "enum": [
+        "news",
+        "finance",
+        "cinema",
+        "education",
+        "documentary",
+        "commercial",
+        "social",
+        "custom"
+      ]
+    },
+    "style": {
+      "type": "string",
+      "minLength": 1
+    },
+    "profile": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 2,
+          "multipleOf": 2
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 2,
+          "multipleOf": 2
+        },
+        "fps": {
+          "enum": [
+            24,
+            25,
+            30,
+            60
+          ]
+        },
+        "targetFrames": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "width",
+        "height",
+        "fps",
+        "targetFrames"
+      ],
+      "additionalProperties": false
+    },
+    "assignmentRevision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approvalPolicy": {
+      "type": "object",
+      "properties": {
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mode": {
+          "enum": [
+            "manual",
+            "hybrid",
+            "autopilot"
+          ]
+        },
+        "requiredManualStages": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "brief",
+              "research",
+              "direction",
+              "script",
+              "bible",
+              "storyboard",
+              "animatic",
+              "visuals",
+              "animation",
+              "audio",
+              "editing",
+              "quality",
+              "render"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "confirmedByUser": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "revision",
+        "mode",
+        "requiredManualStages",
+        "confirmedByUser"
+      ],
+      "additionalProperties": false
+    },
+    "budget": {
+      "type": "object",
+      "properties": {
+        "maxCostMicroUSD": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "maxRequests": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxTokensEstimated": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxWallTimeMs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxAttemptsPerTask": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "maxCandidates": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "maxConcurrentCalls": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "maxCpuWorkers": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "warningFraction": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 0.99
+        },
+        "onLimit": {
+          "enum": [
+            "pause",
+            "stop",
+            "reduce-approved-n"
+          ]
+        },
+        "allowUnknownCost": {
+          "type": "boolean"
+        },
+        "confirmedByUser": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "maxCostMicroUSD",
+        "maxRequests",
+        "maxTokensEstimated",
+        "maxWallTimeMs",
+        "maxAttemptsPerTask",
+        "maxCandidates",
+        "maxConcurrentCalls",
+        "maxCpuWorkers",
+        "warningFraction",
+        "onLimit",
+        "allowUnknownCost",
+        "confirmedByUser"
+      ],
+      "additionalProperties": false
+    },
+    "assetIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "channelSelection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target",
+        "channelProfileHash",
+        "policyHash",
+        "seriesId",
+        "episodeId"
+      ],
+      "properties": {
+        "target": {
+          "enum": [
+            "generic",
+            "facebook"
+          ]
+        },
+        "channelProfileHash": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "policyHash": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "seriesId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "episodeId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "target": {
+                "const": "facebook"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "channelProfileHash": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "policyHash": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "channelProfileHash": {
+                "type": "null"
+              },
+              "policyHash": {
+                "type": "null"
+              },
+              "seriesId": {
+                "type": "null"
+              },
+              "episodeId": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "projectId",
+    "revision",
+    "title",
+    "locale",
+    "input",
+    "genre",
+    "style",
+    "profile",
+    "assetIds"
+  ],
+  "additionalProperties": false
+}

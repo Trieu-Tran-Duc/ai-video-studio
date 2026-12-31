@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "projectId": "demo-project",
+  "revision": "draft-1",
+  "title": "Minh họa Pitago (fixture)",
+  "locale": "vi-VN",
+  "input": {
+    "kind": "topic",
+    "text": "Giải thích định lý Pitago bằng diện tích hình vuông",
+    "preserveScript": false
+  },
+  "genre": "education",
+  "style": "2D motion graphics (fixture)",
+  "profile": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "targetFrames": 450
+  },
+  "assetIds": []
+}

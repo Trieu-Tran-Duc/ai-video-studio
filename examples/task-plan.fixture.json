@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "kind": "render",
+  "sceneIds": [
+    "s1"
+  ],
+  "steps": [
+    {
+      "op": "preview",
+      "intent": "Render approved declarative scene using authorized adapter",
+      "refs": [
+        "s1"
+      ]
+    },
+    {
+      "op": "probe",
+      "intent": "Verify actual frames",
+      "refs": [
+        "s1"
+      ]
+    }
+  ]
+}

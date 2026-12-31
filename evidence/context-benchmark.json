@@ -1,0 +1,487 @@
+{
+  "scope": "synthetic offline task routing, repeated per task; full selected doc/schema bytes vs trimmed/compact; excludes tools, pointers opened later, system and real CLI overhead",
+  "actualTokens": null,
+  "sums": {
+    "rawDocs": 605963,
+    "selectedDocs": 200623,
+    "rawSchemas": 1439582,
+    "selectedSchemas": 245250,
+    "compiledBytes": 544216
+  },
+  "readingBytesReductionPct": 78.2,
+  "compilerOutputVsFullSourceReductionPct": 73.4,
+  "tasks": [
+    {
+      "task": "F01",
+      "rawDocs": 16403,
+      "selectedDocs": 2575,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 4048
+    },
+    {
+      "task": "F02",
+      "rawDocs": 4936,
+      "selectedDocs": 2478,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 3747
+    },
+    {
+      "task": "F03",
+      "rawDocs": 6358,
+      "selectedDocs": 4880,
+      "rawSchemas": 3796,
+      "selectedSchemas": 2159,
+      "compiledBytes": 8540
+    },
+    {
+      "task": "D01",
+      "rawDocs": 15516,
+      "selectedDocs": 3100,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 4544
+    },
+    {
+      "task": "D02",
+      "rawDocs": 10284,
+      "selectedDocs": 1440,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 2878
+    },
+    {
+      "task": "D03",
+      "rawDocs": 5428,
+      "selectedDocs": 1316,
+      "rawSchemas": 39186,
+      "selectedSchemas": 14283,
+      "compiledBytes": 16812
+    },
+    {
+      "task": "D04",
+      "rawDocs": 10365,
+      "selectedDocs": 4054,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 5137
+    },
+    {
+      "task": "A01",
+      "rawDocs": 10483,
+      "selectedDocs": 3243,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 4731
+    },
+    {
+      "task": "A02",
+      "rawDocs": 10760,
+      "selectedDocs": 4174,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 5823
+    },
+    {
+      "task": "A03",
+      "rawDocs": 10760,
+      "selectedDocs": 4174,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 5829
+    },
+    {
+      "task": "A04",
+      "rawDocs": 15697,
+      "selectedDocs": 4033,
+      "rawSchemas": 8659,
+      "selectedSchemas": 3272,
+      "compiledBytes": 8753
+    },
+    {
+      "task": "A05",
+      "rawDocs": 5332,
+      "selectedDocs": 2836,
+      "rawSchemas": 8659,
+      "selectedSchemas": 3272,
+      "compiledBytes": 7554
+    },
+    {
+      "task": "T01",
+      "rawDocs": 5428,
+      "selectedDocs": 2466,
+      "rawSchemas": 8102,
+      "selectedSchemas": 3517,
+      "compiledBytes": 7398
+    },
+    {
+      "task": "T02",
+      "rawDocs": 10364,
+      "selectedDocs": 2263,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 3933
+    },
+    {
+      "task": "T03",
+      "rawDocs": 5428,
+      "selectedDocs": 2922,
+      "rawSchemas": 39186,
+      "selectedSchemas": 9321,
+      "compiledBytes": 13648
+    },
+    {
+      "task": "O01",
+      "rawDocs": 5133,
+      "selectedDocs": 671,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 2102
+    },
+    {
+      "task": "O02",
+      "rawDocs": 10069,
+      "selectedDocs": 2383,
+      "rawSchemas": 51204,
+      "selectedSchemas": 19880,
+      "compiledBytes": 23913
+    },
+    {
+      "task": "O03",
+      "rawDocs": 5133,
+      "selectedDocs": 2114,
+      "rawSchemas": 915,
+      "selectedSchemas": 638,
+      "compiledBytes": 4226
+    },
+    {
+      "task": "O04",
+      "rawDocs": 5133,
+      "selectedDocs": 1297,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 2548
+    },
+    {
+      "task": "V01",
+      "rawDocs": 9959,
+      "selectedDocs": 3288,
+      "rawSchemas": 12238,
+      "selectedSchemas": 5416,
+      "compiledBytes": 10371
+    },
+    {
+      "task": "V02",
+      "rawDocs": 9178,
+      "selectedDocs": 5067,
+      "rawSchemas": 8282,
+      "selectedSchemas": 3399,
+      "compiledBytes": 10341
+    },
+    {
+      "task": "V03",
+      "rawDocs": 6886,
+      "selectedDocs": 3342,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 5006
+    },
+    {
+      "task": "V04",
+      "rawDocs": 10174,
+      "selectedDocs": 3573,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 4830
+    },
+    {
+      "task": "V05",
+      "rawDocs": 5023,
+      "selectedDocs": 1979,
+      "rawSchemas": 51204,
+      "selectedSchemas": 6090,
+      "compiledBytes": 9593
+    },
+    {
+      "task": "Q01",
+      "rawDocs": 5738,
+      "selectedDocs": 1730,
+      "rawSchemas": 51204,
+      "selectedSchemas": 5718,
+      "compiledBytes": 8926
+    },
+    {
+      "task": "Q02",
+      "rawDocs": 11070,
+      "selectedDocs": 3896,
+      "rawSchemas": 51204,
+      "selectedSchemas": 5448,
+      "compiledBytes": 11031
+    },
+    {
+      "task": "Q03",
+      "rawDocs": 10156,
+      "selectedDocs": 2052,
+      "rawSchemas": 51204,
+      "selectedSchemas": 5215,
+      "compiledBytes": 8969
+    },
+    {
+      "task": "U01",
+      "rawDocs": 15793,
+      "selectedDocs": 4046,
+      "rawSchemas": 39186,
+      "selectedSchemas": 9779,
+      "compiledBytes": 15436
+    },
+    {
+      "task": "U02",
+      "rawDocs": 5151,
+      "selectedDocs": 2234,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 3286
+    },
+    {
+      "task": "C01",
+      "rawDocs": 12451,
+      "selectedDocs": 2445,
+      "rawSchemas": 51204,
+      "selectedSchemas": 4360,
+      "compiledBytes": 8493
+    },
+    {
+      "task": "C02",
+      "rawDocs": 12538,
+      "selectedDocs": 1342,
+      "rawSchemas": 51204,
+      "selectedSchemas": 3165,
+      "compiledBytes": 5986
+    },
+    {
+      "task": "C03",
+      "rawDocs": 9976,
+      "selectedDocs": 4135,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 5799
+    },
+    {
+      "task": "C04",
+      "rawDocs": 10355,
+      "selectedDocs": 2317,
+      "rawSchemas": 51204,
+      "selectedSchemas": 3519,
+      "compiledBytes": 7525
+    },
+    {
+      "task": "U03",
+      "rawDocs": 15388,
+      "selectedDocs": 3401,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 4850
+    },
+    {
+      "task": "U04",
+      "rawDocs": 15793,
+      "selectedDocs": 4335,
+      "rawSchemas": 39186,
+      "selectedSchemas": 7048,
+      "compiledBytes": 12889
+    },
+    {
+      "task": "X01",
+      "rawDocs": 6358,
+      "selectedDocs": 5169,
+      "rawSchemas": 3796,
+      "selectedSchemas": 2159,
+      "compiledBytes": 8838
+    },
+    {
+      "task": "X02",
+      "rawDocs": 10889,
+      "selectedDocs": 3876,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 5143
+    },
+    {
+      "task": "E01",
+      "rawDocs": 12363,
+      "selectedDocs": 5990,
+      "rawSchemas": 58432,
+      "selectedSchemas": 7012,
+      "compiledBytes": 14974
+    },
+    {
+      "task": "E02",
+      "rawDocs": 15855,
+      "selectedDocs": 7383,
+      "rawSchemas": 49773,
+      "selectedSchemas": 5770,
+      "compiledBytes": 15358
+    },
+    {
+      "task": "E03",
+      "rawDocs": 12848,
+      "selectedDocs": 2781,
+      "rawSchemas": 49773,
+      "selectedSchemas": 6014,
+      "compiledBytes": 10769
+    },
+    {
+      "task": "E04",
+      "rawDocs": 6212,
+      "selectedDocs": 2710,
+      "rawSchemas": 49773,
+      "selectedSchemas": 6992,
+      "compiledBytes": 11249
+    },
+    {
+      "task": "E05",
+      "rawDocs": 17941,
+      "selectedDocs": 4967,
+      "rawSchemas": 100977,
+      "selectedSchemas": 15444,
+      "compiledBytes": 22473
+    },
+    {
+      "task": "E06",
+      "rawDocs": 10450,
+      "selectedDocs": 5244,
+      "rawSchemas": 2035,
+      "selectedSchemas": 1419,
+      "compiledBytes": 8609
+    },
+    {
+      "task": "E07",
+      "rawDocs": 9271,
+      "selectedDocs": 3204,
+      "rawSchemas": 39186,
+      "selectedSchemas": 9041,
+      "compiledBytes": 14084
+    },
+    {
+      "task": "E11",
+      "rawDocs": 3536,
+      "selectedDocs": 3498,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 4996
+    },
+    {
+      "task": "E12",
+      "rawDocs": 9365,
+      "selectedDocs": 8176,
+      "rawSchemas": 3796,
+      "selectedSchemas": 2159,
+      "compiledBytes": 12131
+    },
+    {
+      "task": "FB01",
+      "rawDocs": 10994,
+      "selectedDocs": 3554,
+      "rawSchemas": 52551,
+      "selectedSchemas": 9336,
+      "compiledBytes": 15119
+    },
+    {
+      "task": "FB02",
+      "rawDocs": 10994,
+      "selectedDocs": 3124,
+      "rawSchemas": 45282,
+      "selectedSchemas": 6331,
+      "compiledBytes": 11280
+    },
+    {
+      "task": "FB03",
+      "rawDocs": 7250,
+      "selectedDocs": 2481,
+      "rawSchemas": 45282,
+      "selectedSchemas": 4986,
+      "compiledBytes": 9050
+    },
+    {
+      "task": "FB04",
+      "rawDocs": 13462,
+      "selectedDocs": 2162,
+      "rawSchemas": 45282,
+      "selectedSchemas": 7368,
+      "compiledBytes": 11367
+    },
+    {
+      "task": "FB05",
+      "rawDocs": 12383,
+      "selectedDocs": 4290,
+      "rawSchemas": 47317,
+      "selectedSchemas": 13334,
+      "compiledBytes": 19904
+    },
+    {
+      "task": "FB06",
+      "rawDocs": 12273,
+      "selectedDocs": 3403,
+      "rawSchemas": 45282,
+      "selectedSchemas": 7983,
+      "compiledBytes": 13161
+    },
+    {
+      "task": "FB07",
+      "rawDocs": 14293,
+      "selectedDocs": 8488,
+      "rawSchemas": 95055,
+      "selectedSchemas": 8895,
+      "compiledBytes": 19967
+    },
+    {
+      "task": "FB08",
+      "rawDocs": 13219,
+      "selectedDocs": 3837,
+      "rawSchemas": 45282,
+      "selectedSchemas": 4371,
+      "compiledBytes": 10273
+    },
+    {
+      "task": "FB09",
+      "rawDocs": 20265,
+      "selectedDocs": 3616,
+      "rawSchemas": 39186,
+      "selectedSchemas": 8393,
+      "compiledBytes": 14317
+    },
+    {
+      "task": "FB10",
+      "rawDocs": 5969,
+      "selectedDocs": 1485,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 2992
+    },
+    {
+      "task": "CT01",
+      "rawDocs": 5479,
+      "selectedDocs": 2445,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 4178
+    },
+    {
+      "task": "CT02",
+      "rawDocs": 18438,
+      "selectedDocs": 5150,
+      "rawSchemas": 4495,
+      "selectedSchemas": 2744,
+      "compiledBytes": 10512
+    },
+    {
+      "task": "CT03",
+      "rawDocs": 11217,
+      "selectedDocs": 1989,
+      "rawSchemas": 0,
+      "selectedSchemas": 0,
+      "compiledBytes": 3977
+    }
+  ]
+}

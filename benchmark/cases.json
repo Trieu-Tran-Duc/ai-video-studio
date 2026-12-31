@@ -1,0 +1,96 @@
+{
+  "status": "planned_not_run",
+  "cases": [
+    {
+      "id": "B01",
+      "genre": "education",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "frames": 180,
+      "brief": "Hình học Pitago nguyên bản; đẳng thức đúng; silent nếu được duyệt",
+      "engines": [
+        "hyperframes",
+        "manim",
+        "motion-canvas"
+      ]
+    },
+    {
+      "id": "B02",
+      "genre": "finance",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "frames": 240,
+      "brief": "Dữ liệu giả lập A=100,B=120,C=110 (đơn vị chỉ số, ghi rõ fixture)",
+      "engines": [
+        "hyperframes-d3",
+        "motion-canvas"
+      ]
+    },
+    {
+      "id": "B03",
+      "genre": "news",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "frames": 300,
+      "brief": "Timeline sự kiện hư cấu gắn nhãn fixture, không phát minh tin thật",
+      "engines": [
+        "hyperframes",
+        "remotion-licensed"
+      ]
+    },
+    {
+      "id": "B04",
+      "genre": "cinema",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "frames": 360,
+      "brief": "Nhân vật vector gốc xuyên 2 cảnh, giữ trang phục",
+      "engines": [
+        "hyperframes",
+        "motion-canvas"
+      ]
+    },
+    {
+      "id": "B05",
+      "genre": "commercial",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "frames": 180,
+      "brief": "Sản phẩm hình khối giả định, logo tự tạo",
+      "engines": [
+        "hyperframes",
+        "remotion-licensed"
+      ]
+    },
+    {
+      "id": "B06",
+      "genre": "social",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "frames": 210,
+      "brief": "Typography tiếng Việt, safe area",
+      "engines": [
+        "hyperframes",
+        "motion-canvas"
+      ]
+    }
+  ]
+}

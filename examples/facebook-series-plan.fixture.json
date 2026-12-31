@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "kind": "series-plan",
+  "recordId": "demo-series-plan",
+  "channelId": "demo-channel",
+  "channelRevision": "r1",
+  "projectId": null,
+  "projectRevision": null,
+  "stageId": null,
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "seriesId": "series1",
+    "topicClusterId": "cluster1",
+    "title": "Khám phá bằng hình ảnh",
+    "premise": "Hình học trực quan",
+    "audienceValue": "Hiểu vì sao",
+    "identityNote": "Màu và nhịp đồng nhất, hook khác",
+    "cadenceNote": null,
+    "episodes": [
+      {
+        "id": "ep1",
+        "topic": "Pitago",
+        "uniqueAngle": "Silent discovery",
+        "strategy": "silent-discovery",
+        "goal": "Hiểu định lý",
+        "primaryPack": "mathematics",
+        "suggestedDurationSeconds": 60,
+        "plannedAt": null,
+        "timezone": null,
+        "status": "draft",
+        "projectRef": null
+      },
+      {
+        "id": "ep2",
+        "topic": "Diện tích",
+        "uniqueAngle": "Miniature measurement",
+        "strategy": "miniature",
+        "goal": "Hiểu diện tích",
+        "primaryPack": "mathematics",
+        "suggestedDurationSeconds": 45,
+        "plannedAt": null,
+        "timezone": null,
+        "status": "draft",
+        "projectRef": null
+      }
+    ],
+    "confirmedByUser": false
+  }
+}

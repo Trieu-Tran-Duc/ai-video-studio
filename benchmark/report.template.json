@@ -1,0 +1,23 @@
+{
+  "status": "not_run",
+  "caseId": null,
+  "engineVersion": null,
+  "commitSHA": null,
+  "licenseApproval": null,
+  "cpuProof": null,
+  "os": null,
+  "cpu": null,
+  "ramGB": null,
+  "profile": null,
+  "sourceHash": null,
+  "attempts": [],
+  "p50WallMs": null,
+  "p95WallMs": null,
+  "peakRssBytes": null,
+  "fps": null,
+  "hardChecks": null,
+  "qualityEvidence": null,
+  "usageSource": null,
+  "costMicroUSD": null,
+  "notes": "Điền số đo và evidence thực tế, không ghi 0 thay null."
+}

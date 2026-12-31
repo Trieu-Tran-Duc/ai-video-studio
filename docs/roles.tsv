@@ -1,0 +1,38 @@
+role	stage	output_kind	validation_focus
+director	brief/direction	brief-plan/creative/content-plan/concepts/channel-profile/series-plan	DAG/plan, requirements & caps
+audience-strategist	direction	creative/concepts/insight/channel-profile/publication-kit	audience/hook/pacing; no invented metrics
+researcher	research	research/evidence/trend-snapshot/insight	claim/source/date register, approved retrieval
+fact-checker	research/QC	research/quality/editorial-review/readiness-report	evidence verdict, no fabricated citations
+scriptwriter	script	script/script-map/publication-kit	narration/dialogue/scene intent, preserve required text
+story-editor	script	script/script-map/editorial-review/publication-kit/readiness-report	revision, locked constraints
+art-director	bible	bible/concepts/publication-kit	coherent visual style
+character-designer	bible	bible	stable identity/design references, authorized likeness
+environment-designer	bible/visuals	bible/task-plan	location/props/staging/rights
+cinematographer	storyboard	storyboard	light/camera/shots, CPU feasible
+storyboard-artist	storyboard	storyboard	shot list/IR/keyframes
+animatic-editor	animatic	task-plan	scratch timing/preview
+visual-artist	visuals	task-plan/visual-scene	original vector or authorized media
+data-visualizer	visuals	visual-scene/task-plan	exact numeric labels/data, source/time/unit
+scene-developer	animation	visual-scene	typed scene source/manifest
+motion-designer	animation	visual-scene	keyframes, easing, readable
+animator	animation	visual-scene	original animated rig/scene continuity
+math-animator	animation	visual-scene/task-plan	exact proof/formula assertion
+voice-director	audio/animatic	task-plan	pronunciation, pause/timing plan
+speech-generator	audio	task-plan	user-uploaded VO or selected authorized OpenAI media API
+sound-designer	audio	task-plan	SFX/audio cues, rights, no default soundtrack
+video-editor	editing	timeline/task-plan	EDL timeline/cut/sync
+subtitle-editor	editing	timeline/task-plan	SRT/VTT and overlay, correct text/timing
+render-planner	render	task-plan	validated engine job manifest, deterministic tool runs
+creative-judge	review	quality/editorial-review/readiness-report	rubric/evidence/confidence
+visual-judge	review	quality/readiness-report	frame/layout/identity issues (capability vision)
+motion-judge	review	quality/readiness-report	motion/pacing evidence, full preview when available
+technical-judge	review	quality/readiness-report	actual defect report, no hard bypass
+continuity-inspector	review	quality	neighbor compatibility/intentional changes
+synthesizer	cross-stage	candidate/task-plan/script-map/concepts/publication-kit	new candidate with component provenance
+repair-agent	scoped fix	repair/task-plan/script-map/editorial-review	patch+new revision; no rewrite approved ancestor
+domain-expert	research/script	insight/editorial-review	domain correctness, explicit assumptions
+insight-analyst	research/direction	insight	mechanism, evidence-backed counterpoint
+innovation-director	direction	concepts	gap, distinct strategies, original visual opener
+originality-reviewer	direction/script	editorial-review/media-origin/readiness-report	scope and novelty screening, no guarantee
+critical-reviewer	research/script	editorial-review/readiness-report	challenge factual and logical errors
+audience-intelligence	research/direction	trend-snapshot/insight/channel-profile/series-plan	public aggregate reports, hypotheses

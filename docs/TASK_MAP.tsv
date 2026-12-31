@@ -1,0 +1,60 @@
+task	milestone	owner	read_sections	contracts_or_evidence	acceptance	schema_slices
+F01	M0	architect	DESKTOP#Architecture / ADR;PLAN#M0	STATE.md;package manifests if existing	ADR+lock proposal approved	
+F02	M0	architect	CONTRACTS#Contract boundary	contracts/README.md;target schema/reference	JSON+TS+semantic validation	
+F03	M0	repository-auditor	AUDIT#Registry record;repos/INDEX	contracts/repo-audit.schema.json;selected card	off until evidence	
+D01	M1	desktop-engineer	DESKTOP#IPC;SECURITY#Threat checklist	contracts/interfaces.ts	typed IPC negative tests	
+D02	M1	workflow-engineer	SECURITY#Storage & recovery;WORKFLOW#Queue/recovery	contracts/storage.sql	CAS+migration+restore	
+D03	M1	workflow-engineer	USAGE#Events / UI	contracts/events.schema.json	replay/gap/dedup	events=*
+D04	M1	desktop-engineer	DESKTOP#UI design system;DESKTOP#Screen acceptance	one workspace source	desktop theme/DPI	
+A01	M2	model-engineer	MODELS#Official transports;SECURITY#Threat checklist	interfaces.ts;auth fixture	authorized vault/disconnect	
+A02	M2	model-engineer	MODELS#Runtime contract;USAGE#Token accounting	docs/repos/AI.md;interfaces.ts	actual Claude ID/usage or blocked	
+A03	M2	model-engineer	MODELS#Runtime contract;USAGE#Token accounting	docs/repos/AI.md;interfaces.ts	actual Codex/OpenAI ID/usage or blocked	
+A04	M2	model-engineer	MODELS#User authorization;DESKTOP#Screen acceptance	assignments.schema.json	blank required picker	
+A05	M2	model-engineer	MODELS#Runtime contract	assignments.schema.json;reference/test_core.py	core preflight, no fallback	
+T01	M2	model-engineer	USAGE#Token accounting;USAGE#Pricing/budget	usage.schema.json;reference/test_core.py	dedupe+null	
+T02	M2	model-engineer	USAGE#Pricing/budget;CONTRACTS#Budget and event identity	storage.sql;reference/test_core.py	atomic cap + no negative/unknown bypass	
+T03	M2	desktop-engineer	USAGE#Events / UI;USAGE#Usage analytics	events.schema.json	real telemetry only	events=task.progress,worker.metrics,usage.updated,model.request,model.response,render.progress,stage.changed,budget.blocked,budget.warning
+O01	M3	workflow-engineer	WORKFLOW#Queue/recovery	storage.sql;reference/test_core.py	lease/reconcile/retry	
+O02	M3	workflow-engineer	WORKFLOW#13 stages;CONTRACTS#Stage output map	artifact.schema.json;roles.tsv	DAG prereq	artifact=*
+O03	M3	workflow-engineer	WORKFLOW#Atomic gate & commands;WORKFLOW#Invalidation	approval.schema.json;reference/test_core.py	stale/duplicate/rollback	
+O04	M3	workflow-engineer	WORKFLOW#Queue/recovery;WORKFLOW#Policy	storage.sql	resume/cancel/unknown billing	
+V01	M4	render-engineer	RENDER#Frame contract;CONTRACTS#Contract boundary	scene.schema.json;visual-scene.schema.json	CAS rights/semantic	
+V02	M4	render-engineer	RENDER#Adapter & routing;repos/INDEX	docs/repos/R02.md;docs/repos/R01.md;visual-scene.schema.json	CPU preview or blocked	
+V03	M4	render-engineer	RENDER#Pipeline;docs/repos/R09.md	evidence/ffmpeg-smoke.json;contracts/interfaces.ts	actual frames/decode	
+V04	M4	render-engineer	RENDER#Pipeline;SECURITY#Threat checklist	worker code	real isolated CPU	
+V05	M4	render-engineer	RENDER#Frame contract;RENDER#Audio & subtitles	artifact.schema.json;examples/timeline.fixture.json	exact cuts/audio+export	artifact=timeline,audio,export
+Q01	M5	quality-reviewer	QUALITY#Hard gate (non-waivable)	artifact.schema.json;reference/test_core.py	actual evidence	artifact=quality,animation,export
+Q02	M5	model-engineer	QUALITY#Arena & selection;MODELS#Runtime contract	artifact.schema.json;roles.tsv	explicit Judge+Arena	artifact=candidate,quality,repair
+Q03	M5	render-engineer	RENDER#Incremental cache/repair;WORKFLOW#Invalidation	artifact.schema.json;reference/test_core.py	scoped repair	artifact=repair,animation,timeline
+U01	M5	desktop-engineer	DESKTOP#Screen acceptance;USAGE#Events / UI	events.schema.json	gate/monitor	events=approval.required,approval.resolved,task.started,task.progress,task.completed,task.failed,stage.ready,stage.changed,usage.updated,budget.blocked
+U02	M5	desktop-engineer	SECURITY#Windows release	installer evidence	actual Windows smoke	
+C01	M6	render-engineer	PRODUCTION#Brief/Bibles;CONTRACTS#Stage output map	artifact.schema.json;roles.tsv	continuity+genre	artifact=bible,brief-plan
+C02	M6	render-engineer	PRODUCTION#Storyboard / Animatic;RENDER#Frame contract	artifact.schema.json	approved timing	artifact=storyboard,animatic
+C03	M6	render-engineer	PRODUCTION#Genre presets;docs/repos/R07.md;docs/repos/R08.md	benchmark/cases.json	exact data/formula	
+C04	M6	model-engineer	RENDER#Audio & subtitles;MODELS#Official transports	artifact.schema.json;docs/repos/AI.md	authorized media or uploaded VO	artifact=audio,animatic
+U03	M7	desktop-engineer	DESKTOP#Wireframes;RENDER#Frame contract	examples/timeline.fixture.json	frame-accurate editor	
+U04	M7	desktop-engineer	DESKTOP#Screen acceptance;USAGE#Usage analytics	events.schema.json	Arena/accessibility	events=task.progress,usage.updated,artifact.created
+X01	M8	repository-auditor	AUDIT#POC tasks;repos/INDEX	one repo card;repo-audit.schema.json	proved value, CPU+license	
+X02	M8	desktop-engineer	SECURITY#Windows release;QUALITY#Acceptance matrix	evidence path	installer sign-off	
+E01	M3	content-engineer	CONTENT#Depth & team;CAPABILITIES;packs/INDEX	editorial.schema.json;assignments.schema.json	confirm role pack profile, missing blocks	editorial=content-plan
+E02	M3	content-engineer	CONTENT#Research workflow;SOURCES_EDITORIAL;EDITORIAL_CONTRACTS#Semantic checks	editorial.schema.json;repos/R15.md;repos/R16.md	host evidence + injection/rights/SSRF/unknown	editorial=evidence,trend-snapshot
+E03	M3	content-engineer	CONTENT#Research workflow;EDITORIAL_CONTRACTS#Storage & adapter	editorial.schema.json;editorial.ts;storage.sql	evidence ID and TTL/cache scoped	editorial=evidence,insight,creative-memory
+E04	M3	content-engineer	INNOVATION#Trend → gap;INNOVATION#Creative Memory & iteration	editorial.schema.json;repos/R21.md	corpus empty unknown and distinct concept	editorial=concepts,creative-memory,trend-snapshot
+E05	M3	content-engineer	CONTENT#Script Arena;INNOVATION#Beat design;EDITORIAL_RECIPES#Common prefix;EDITORIAL_RECIPES#Task prompts	editorial.schema.json;artifact.schema.json	bounded N synthesis provenance no broken promise	editorial=concepts,script-map,editorial-review;artifact=script,candidate,quality,repair
+E06	M3	workflow-engineer	EDITORIAL_CONTRACTS#Schema & gate;EDITORIAL_CONTRACTS#Semantic checks;WORKFLOW#Atomic gate & commands	stage-bundle.schema.json;storage.sql;reference/test_editorial.py	stale hash lock and factual/gate block	
+E07	M3	desktop-engineer	CONTENT_UX#Screens;CONTENT_UX#Acceptance;USAGE#Events / UI	editorial.ts;events.schema.json	research/arena/approval real state	events=task.started,task.progress,task.completed,stage.changed,approval.required,approval.resolved,usage.updated
+E11	M5	editorial-reviewer	EDITORIAL_QA#Acceptance;EDITORIAL_QA#Benchmark	benchmark/editorial-cases.json;reference/test_editorial.py	independent/human evaluation actual no fake stats	
+E12	M6	repository-auditor	AUDIT#POC tasks;repos/INDEX;SOURCES_EDITORIAL	selected R15–R21 card;repo-audit.schema.json	no duplicate parser/index; approved exact pin	
+FB01	M3	facebook-engineer	CHANNEL_INTELLIGENCE#Audience Bible & Channel DNA;FACEBOOK_READINESS#Contract & storage;FACEBOOK_READINESS#Semantic checks	facebook.schema.json;project.schema.json;facebook.ts;storage.sql	explicit local profile/target CAS, no account	facebook=channel-profile,policy-snapshot
+FB02	M3	facebook-engineer	CHANNEL_INTELLIGENCE#Planning & calendar;CHANNEL_INTELLIGENCE#Research and innovation;FACEBOOK_READINESS#Semantic checks	facebook.schema.json;examples/facebook-series-plan.fixture.json	series/unique angles and date; no publish	facebook=series-plan,channel-profile
+FB03	M4	facebook-engineer	FACEBOOK_READINESS#Origin & transformation;FACEBOOK_READINESS#Semantic checks	facebook.schema.json;examples/facebook-media-origin.fixture.json	rights/origin evidence, watermark flags	facebook=media-origin
+FB04	M3	facebook-engineer	FACEBOOK_READINESS#Engagement checks;FACEBOOK_READINESS#Publication kit;INNOVATION#Beat design	facebook.schema.json;examples/facebook-publication-kit.fixture.json	truthful hook/title and draft kit	facebook=publication-kit,readiness-report
+FB05	M5	workflow-engineer	FACEBOOK_READINESS#Local readiness gate;FACEBOOK_READINESS#Contract & storage;FACEBOOK_READINESS#Semantic checks;WORKFLOW#Atomic gate & commands	stage-bundle.schema.json;facebook.schema.json;storage.sql;reference/test_facebook.py	exact final hash, non-waivable gate	facebook=readiness-report,publication-kit,media-origin,policy-snapshot
+FB06	M5	facebook-engineer	FACEBOOK_READINESS#Publication kit;FACEBOOK_READINESS#Semantic checks;RENDER#Pipeline	facebook.schema.json;facebook.ts	verified local kit/no publish	facebook=publication-kit,media-origin
+FB07	M3	content-engineer	FACEBOOK_QA#Public guidance & trend sources;FACEBOOK_QA#Trend evidence;SOURCES_EDITORIAL;EDITORIAL_CONTRACTS#Semantic checks	editorial.schema.json;facebook.schema.json;examples/editorial-trend-snapshot.fixture.json;reference/test_editorial.py	public aggregate report/denominator/source evidence only, unavailable stays unknown	editorial=trend-snapshot,evidence;facebook=policy-snapshot
+FB08	M5	facebook-engineer	FACEBOOK_QA#Rubric;FACEBOOK_QA#Trend evidence;FACEBOOK_READINESS#Local readiness gate	facebook.schema.json;examples/facebook-readiness-report.fixture.json;reference/test_facebook.py	7 soft weights/evidence/unknown, no predicted metrics or auto pass hypothesis	facebook=readiness-report
+FB09	M5	desktop-engineer	CHANNEL_INTELLIGENCE#Role mapping & screens;FACEBOOK_READINESS#Screens;CONTENT_UX#Acceptance;USAGE#Events / UI	facebook.ts;events.schema.json	local channel/readiness/kit; real monitor; no Performance/Insights	events=task.progress,usage.updated,approval.required,approval.resolved,stage.changed
+FB10	M5	editorial-reviewer	FACEBOOK_QA#Acceptance;FACEBOOK_QA#Benchmark	benchmark/facebook-cases.json;reference/test_facebook.py	offline negative tests + actual Windows authorized when ready	
+CT01	M0	architect	CONTEXT#Claude Code;CONTEXT#Acceptance & benchmark	scripts/context_compiler.py;reference/test_context.py;docs/TASK_MAP.tsv	all routes deterministic, no missing heading, cap & full validation; parent fixes	
+CT02	M2	context-engineer	CONTEXT#Runtime context & evidence;CONTEXT#Budget, cache & telemetry;USAGE#Pricing/budget;CONTENT#Context & prompt	context.schema.json;context.ts;interfaces.ts;storage.sql;reference/test_context.py	exact scoped CAS refs; mandatory preserved; budget before dispatch; unknown/stale blocked	
+CT03	M5	quality-reviewer	CONTEXT#Acceptance & benchmark;QUALITY#Benchmark	benchmark/context-cases.json;evidence/context-benchmark.json;reference/test_context.py	offline bytes and actual token/cost when authorized, quality parity, no fabricated measurement	

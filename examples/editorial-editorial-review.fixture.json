@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "kind": "editorial-review",
+  "artifactId": "fixture-editorial-review",
+  "projectId": "fixture",
+  "projectRevision": "r1",
+  "stageId": "script",
+  "roleId": "critical-reviewer",
+  "taskId": "fixture-task",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "targetHash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "rubricVersion": "fixture-rubric",
+    "independence": "manual",
+    "hardFindings": [
+      {
+        "code": "CLAIMS",
+        "status": "unknown",
+        "evidenceIds": [],
+        "reason": "Fixture không phải kiểm chứng thực"
+      }
+    ],
+    "dimensions": [
+      {
+        "id": "novelty",
+        "weight": 100,
+        "score": null,
+        "confidence": "unknown",
+        "evidenceIds": [],
+        "reason": "Không có corpus"
+      }
+    ],
+    "repairTargets": [],
+    "limitations": "Demo no real score"
+  }
+}

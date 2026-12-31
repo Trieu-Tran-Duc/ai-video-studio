@@ -1,0 +1,7 @@
+# Unified AI Video Studio V3 Lean R3.2
+- Windows Electron/React/TS desktop; SQLite/CAS/local workers, CPU render; no website/Cloudflare/GPU/local AI inference. Authorized Claude/Codex/OpenAI only; explicit model per active role, no default/hidden fallback.
+- WORKFLOW: user-selected Manual/Hybrid/Autopilot, exact gate/rev, hard evidence non-waivable, pause/resume/rollback; USAGE budget reservation before call. SECURITY controls IPC/rights/network/OS sandbox.
+- CONTENT/INNOVATION: accurate, deep, original, truthful hook/payoff, best eligible component synthesis. Facebook scope only local channel plan + prepublication readiness/QA based on public aggregate trends, no account/post/video tracking, Insights, scrape, autopublish or viral guarantees.
+- Render approved pinned CPU engines only; real preview/QC/scene repair. DESKTOP original dark/light dock UI, timeline/storyboard/Arena/Approval; actual task/model/tool/repo/tokens/cost/time/ETA/CPU/RAM/logs, unknown≠0.
+## Work protocol
+Read STATE and PLAN current milestone if unapproved. One approved task via `python scripts/context_compiler.py ID`; route owner from TASK_MAP, exact heading/schema slices/pointers. --full-schema when changing validators/schema/cross-kind. No broad reads; if compiler blocked fix/ask, use canonical refs. Small tasks inline; one owner if useful, no fanout. Parent tests, logs evidence, checkpoint ≤25 lines, next user approval. Context compiler reduces document bytes, not measured model tokens. Runtime context rules in CONTEXT. Reviews/sources/cards on demand only.

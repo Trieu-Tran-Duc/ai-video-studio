@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "projectId": "fixture",
+  "projectRevision": "r1",
+  "assignmentRevision": "a1",
+  "taskId": "task",
+  "attemptId": "attempt",
+  "model": {
+    "provider": "anthropic",
+    "transport": "anthropic-messages",
+    "accountId": "fixture-account",
+    "modelId": "fixture-model-not-real"
+  },
+  "selectorVersion": "v1",
+  "promptHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "schemaHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "policyHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "inputHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "included": [
+    {
+      "artifactHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "locator": "locked words",
+      "mandatory": true
+    }
+  ],
+  "omitted": [],
+  "contextWindow": 8192,
+  "inputUpper": 1000,
+  "countSource": "conservative-estimate",
+  "reservedOutput": 1000,
+  "reservedOverhead": 128,
+  "decision": "ready",
+  "packHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ]
+}

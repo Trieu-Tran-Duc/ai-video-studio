@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Repo audit eligibility \u2014 fail closed",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "repoId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "repoUrl": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "commitSha": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^(?:[a-f0-9]{40}|[a-f0-9]{64})$"
+    },
+    "kind": {
+      "enum": [
+        "design",
+        "engine",
+        "component",
+        "utility",
+        "workflow"
+      ]
+    },
+    "packageVersions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      },
+      "minItems": 0,
+      "maxItems": 256
+    },
+    "entrypoints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      },
+      "minItems": 0,
+      "maxItems": 256
+    },
+    "sourceEvidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      },
+      "minItems": 0,
+      "maxItems": 256
+    },
+    "licenseStatus": {
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ]
+    },
+    "licenseEvidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      },
+      "minItems": 0,
+      "maxItems": 256
+    },
+    "cpuStatus": {
+      "enum": [
+        "pending",
+        "pass",
+        "fail"
+      ]
+    },
+    "gpuRequired": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "securityStatus": {
+      "enum": [
+        "pending",
+        "pass",
+        "fail"
+      ]
+    },
+    "windowsStatus": {
+      "enum": [
+        "pending",
+        "pass",
+        "fail"
+      ]
+    },
+    "pocEvidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      },
+      "minItems": 0,
+      "maxItems": 256
+    },
+    "approvedBy": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "enabled": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "repoId",
+    "repoUrl",
+    "commitSha",
+    "kind",
+    "packageVersions",
+    "entrypoints",
+    "sourceEvidence",
+    "licenseStatus",
+    "licenseEvidence",
+    "cpuStatus",
+    "gpuRequired",
+    "securityStatus",
+    "windowsStatus",
+    "pocEvidence",
+    "approvedBy",
+    "enabled"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "enabled": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "commitSha": {
+            "type": "string",
+            "pattern": "^(?:[a-f0-9]{40}|[a-f0-9]{64})$"
+          },
+          "licenseStatus": {
+            "const": "approved"
+          },
+          "cpuStatus": {
+            "const": "pass"
+          },
+          "gpuRequired": {
+            "const": false
+          },
+          "securityStatus": {
+            "const": "pass"
+          },
+          "windowsStatus": {
+            "const": "pass"
+          },
+          "sourceEvidence": {
+            "minItems": 1
+          },
+          "licenseEvidence": {
+            "minItems": 1
+          },
+          "pocEvidence": {
+            "minItems": 1
+          },
+          "packageVersions": {
+            "minItems": 1
+          },
+          "entrypoints": {
+            "minItems": 1
+          },
+          "approvedBy": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}

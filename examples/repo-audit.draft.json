@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "repoId": "R02",
+  "repoUrl": "https://github.com/heygen-com/hyperframes",
+  "commitSha": null,
+  "kind": "engine",
+  "packageVersions": [],
+  "entrypoints": [],
+  "sourceEvidence": [],
+  "licenseStatus": "pending",
+  "licenseEvidence": [],
+  "cpuStatus": "pending",
+  "gpuRequired": null,
+  "securityStatus": "pending",
+  "windowsStatus": "pending",
+  "pocEvidence": [],
+  "approvedBy": null,
+  "enabled": false
+}

@@ -1,0 +1,10 @@
+{"schemaVersion":1,"fixtureOnly":true,"cases":[
+{"id":"CT-01","task":"E05","expect":"same canonical validators, selected concepts/script-map/candidate/review branches; report raw bytes separately"},
+{"id":"CT-02","task":"FB05","expect":"preserve mandatory policy/origin/readiness, omit unrelated kind branches; no tracking"},
+{"id":"CT-03","task":"D03","expect":"cross-kind events full compact schema, no unsafe slicing"},
+{"id":"CT-04","task":"CT02","expect":"missing mandatory/stale model/rev/unknown upper -> blocked"},
+{"id":"CT-05","task":"E03","expect":"same verified evidence refs, reuse only valid current CAS"},
+{"id":"CT-06","task":"V05","expect":"one local scene/timeline scope, never drop locked timing"},
+{"id":"CT-07","task":"FB07","expect":"aggregate report only, unknown not invented"},
+{"id":"CT-08","task":"Q02","expect":"authorized model pool, bounded candidates and complete evidence for judge/synth"}
+],"actualTokenBenchmark":"pending authorized identical model/CLI/brief acceptance run; record all main/subagent calls, input/output/cache/reasoning as available, cost and quality"}

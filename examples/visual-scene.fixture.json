@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "projectId": "fixture",
+  "revision": "r1",
+  "sceneId": "s1",
+  "sceneIrHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "bibleHash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "width": 360,
+  "height": 640,
+  "fps": 30,
+  "durationFrames": 90,
+  "background": "#152B49",
+  "layers": [
+    {
+      "id": "shape",
+      "kind": "rect",
+      "z": 0,
+      "startFrame": 0,
+      "endFrame": 90,
+      "x": 40,
+      "y": 220,
+      "width": 240,
+      "height": 160,
+      "opacity": 1,
+      "fill": "#46C9A8",
+      "tracks": [
+        {
+          "property": "x",
+          "keys": [
+            {
+              "frame": 0,
+              "value": 40,
+              "ease": "linear"
+            },
+            {
+              "frame": 30,
+              "value": 60,
+              "ease": "ease-out"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

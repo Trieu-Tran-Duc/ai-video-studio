@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "kind": "policy-snapshot",
+  "recordId": "demo-policy-snapshot",
+  "channelId": "demo-channel",
+  "channelRevision": "r1",
+  "projectId": null,
+  "projectRevision": null,
+  "stageId": null,
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "policyRevision": "p1",
+    "target": "facebook",
+    "checkedAt": "2026-12-31T00:00:00Z",
+    "expiresAt": null,
+    "scope": "Fixture, no real policy confirmation",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/",
+        "summary": "Fixture only",
+        "checkedAt": "2026-12-31T00:00:00Z",
+        "documentHash": null,
+        "verification": "unavailable"
+      }
+    ],
+    "state": "review-required",
+    "confirmedByUser": false,
+    "limitations": "No actual platform access or verified eligibility"
+  }
+}

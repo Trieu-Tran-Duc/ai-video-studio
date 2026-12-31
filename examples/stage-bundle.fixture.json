@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "projectId": "fixture",
+  "projectRevision": "r1",
+  "stageId": "script",
+  "baseArtifactHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "editorialArtifactHashes": [
+    "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  ],
+  "configurationHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "assignmentRevision": "r1",
+  "policyRevision": "p1",
+  "rubricRevision": "q1"
+}

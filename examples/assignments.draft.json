@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "projectId": "demo-project",
+  "revision": "draft-unassigned",
+  "confirmedByUser": false,
+  "activeRoles": [
+    {
+      "roleId": "director",
+      "active": true,
+      "capabilities": [
+        "text",
+        "structured-output"
+      ]
+    },
+    {
+      "roleId": "scriptwriter",
+      "active": true,
+      "capabilities": [
+        "text",
+        "structured-output"
+      ]
+    },
+    {
+      "roleId": "storyboard-artist",
+      "active": true,
+      "capabilities": [
+        "text",
+        "structured-output"
+      ]
+    },
+    {
+      "roleId": "scene-developer",
+      "active": true,
+      "capabilities": [
+        "code"
+      ]
+    },
+    {
+      "roleId": "creative-judge",
+      "active": true,
+      "capabilities": [
+        "text",
+        "structured-output"
+      ]
+    },
+    {
+      "roleId": "synthesizer",
+      "active": true,
+      "capabilities": [
+        "text",
+        "structured-output"
+      ]
+    },
+    {
+      "roleId": "repair-agent",
+      "active": true,
+      "capabilities": [
+        "text",
+        "structured-output"
+      ]
+    }
+  ],
+  "assignments": []
+}

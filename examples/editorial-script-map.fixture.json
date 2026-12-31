@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "kind": "script-map",
+  "artifactId": "fixture-script-map",
+  "projectId": "fixture",
+  "projectRevision": "r1",
+  "stageId": "script",
+  "roleId": "scriptwriter",
+  "taskId": "fixture-task",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "scriptArtifactHash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "candidateId": "v1",
+    "fps": 30,
+    "totalFrames": 90,
+    "beats": [
+      {
+        "id": "b1",
+        "sceneId": "scene1",
+        "startFrame": 0,
+        "durationFrames": 45,
+        "narration": "Ba hình vuông.",
+        "visualIntent": "Mảnh ghép",
+        "mechanism": "visual-mystery",
+        "emotionIntent": "tò mò",
+        "frictionHypothesis": null,
+        "claimIds": [],
+        "componentIds": [
+          "k1"
+        ]
+      },
+      {
+        "id": "b2",
+        "sceneId": "scene2",
+        "startFrame": 45,
+        "durationFrames": 45,
+        "narration": "Ba bình phương cộng bốn bình phương bằng năm bình phương.",
+        "visualIntent": "Mảnh ghép",
+        "mechanism": "visual-mystery",
+        "emotionIntent": "tò mò",
+        "frictionHypothesis": null,
+        "claimIds": [
+          "c1"
+        ],
+        "componentIds": [
+          "k1"
+        ]
+      }
+    ],
+    "promises": [
+      {
+        "id": "p1",
+        "question": "Tổng diện tích?",
+        "openedBeatId": "b1",
+        "closedBeatId": "b2",
+        "resolution": "answered",
+        "note": null
+      }
+    ],
+    "components": [
+      {
+        "id": "k1",
+        "kind": "hook",
+        "text": "Ba hình vuông, một phép cộng.",
+        "claimIds": [],
+        "sourceComponentIds": []
+      }
+    ],
+    "sourceCandidateIds": [
+      "v1"
+    ],
+    "lockedTextHash": null
+  }
+}

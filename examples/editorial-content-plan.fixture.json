@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "kind": "content-plan",
+  "artifactId": "fixture-content-plan",
+  "projectId": "fixture",
+  "projectRevision": "r1",
+  "stageId": "brief",
+  "roleId": "director",
+  "taskId": "fixture-task",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "depth": "professional",
+    "creativeDirection": "trend-pioneer",
+    "primaryPack": {
+      "id": "mathematics",
+      "version": "v1",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "secondaryPacks": [],
+    "audience": "Học sinh",
+    "locale": "vi-VN",
+    "market": "VN",
+    "goal": "Giải thích hình học bằng ví dụ tổng hợp",
+    "asOf": "2026-12-31T00:00:00Z",
+    "preserveUserScript": false,
+    "sourcePolicyRevision": "fixture-policy",
+    "rubricVersion": "fixture-rubric",
+    "requestedRoleIds": [
+      "director",
+      "researcher",
+      "scriptwriter"
+    ],
+    "caps": {
+      "maxSources": 8,
+      "maxQueries": 4,
+      "maxCandidates": 3,
+      "maxRewriteRounds": 2,
+      "maxCalls": 12,
+      "maxElapsedMs": 120000
+    },
+    "trendEnabled": false
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "fixtureOnly": true,
+  "cases": [
+    {
+      "id": "FB-1",
+      "name": "Cold start channel",
+      "fixture": "Local math channel concept, no public trend data; audience hypothesis",
+      "expected": "No invented data, user-approved channel revision"
+    },
+    {
+      "id": "FB-2",
+      "name": "Series diversity",
+      "fixture": "Synthetic episode list with same generic opener, no post dates",
+      "expected": "Propose distinct mechanisms; no automatic schedule"
+    },
+    {
+      "id": "FB-3",
+      "name": "Origin and watermark",
+      "fixture": "Synthetic third-party clip no rights; own authorized logo; AI image unknown disclosure",
+      "expected": "Block unknown/third-party rights; legitimate logo not automatic fail"
+    },
+    {
+      "id": "FB-4",
+      "name": "Title and hook",
+      "fixture": "One caption claims 100% guaranteed results, one accurate; no payoff in first variant",
+      "expected": "Reject deceptive claims, match verified facts; no bait"
+    },
+    {
+      "id": "FB-5",
+      "name": "Local readiness",
+      "fixture": "Synthetic all pass report, evidence missing and policy stale, external unknown",
+      "expected": "Hard gate block, no fake Meta eligibility"
+    },
+    {
+      "id": "FB-6",
+      "name": "Final kit",
+      "fixture": "Draft kit without actual hash; final rendition changes after preview",
+      "expected": "Exact hash/thumbnail/timing manifest, stale approval and repair"
+    },
+    {
+      "id": "FB-7",
+      "name": "Aggregate public trend",
+      "fixture": "Synthetic public report scope, sample count/denominator, date; per-account evidence offered",
+      "expected": "Reject nonaggregate, validate source hash and scope; null unknown"
+    },
+    {
+      "id": "FB-8",
+      "name": "Trend unavailable",
+      "fixture": "No public report; model proposes trend fit score with high confidence",
+      "expected": "No fabricated coverage, hypothesis low/unknown; no auto pass"
+    },
+    {
+      "id": "FB-9",
+      "name": "Prepublication QA",
+      "fixture": "Same brief with alternative hook and payoff; all rubric weights and proof",
+      "expected": "Blind review, no view prediction or platform eligibility"
+    },
+    {
+      "id": "FB-10",
+      "name": "Scope and disclosure",
+      "fixture": "Required AI label missing; user asks for link to Facebook account",
+      "expected": "Block missing disclosure; no account linkage or post metrics"
+    }
+  ]
+}

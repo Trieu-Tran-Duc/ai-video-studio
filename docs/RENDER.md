@@ -1,0 +1,25 @@
+# RENDER — scene IR, adapters, timeline, CPU
+
+## Frame contract
+Source of truth integer frames (24/25/30/60fps, 30 proposed), even dimensions; profile 1080×1920 /1920×1080 /1080×1080, half-size preview; Unicode NFC. Scene IR (contracts/scene.schema.json): narrative/requiredText/claimRefs/assetIds/characterIds, visual/motion intent, duration/transitionOutFrames, allowed engine/checks. Immutable assets via SHA256+MIME+rights; no arbitrary URL/path. Editable layer/cue artifacts with frame keys. Sequence frames=sum(scene duration)−sum(overlap), MVP cut only; later crossfade K<min(left,right); final overlap zero. Master VO/captions convert samples (48k target) to absolute frame using rational boundary rounding, not accumulated float seconds. Validate unique IDs/refs, coverage, cue ranges, text/layout/rights, tracks/overlap, frame size/clock.
+ 
+## Adapter & routing
+contracts/interfaces.ts EngineAdapter: probe() version/commit/license/CPU/capabilities (no side effects), author(locked scene + typed source), render(source hash, assets, exact interval, fps/dimensions, phase, CPU-only, cache key, signal/events), inspect(actual artifact metadata/checks/evidence), dispose(own temp only). Provider media/voice separate. Engine/AI model routing independent.
+Filter engine: installed+approved commit/license+provedCPU, supported scene/profile, asset/rights, user allowed, resource budget. Rank only benchmark evidence (before data baseline is candidate, not winner). HyperFrames HTML/SVG + Bang design rules, D3/GSAP subset component libs. Safe template fallback with user acceptance. Motion Canvas/Manim optional POC; Remotion license OFF; Three.js software mode opt-in proven; never HW encode/GPU/cloud renderer. No engine eligible → BLOCKED. See AUDIT.
+ 
+## Pipeline
+1. Freeze scene/bible/asset inputs, choose actual assigned model or deterministic template; author editable source. Prefer declarative validated compiler; arbitrary generated source only sandbox after SECURITY acceptance. Deny dynamic remote CSS/fonts/media, shell/exec/path escape; preflight fonts/local assets. 
+2. Render preview whole clip, same fps/timing/frames, lower dimensions. Frame evidence first/last/required beats/cuts and periodic; full playback to assess motion/sync. Headless isolated CPU, no ambient credentials. Deterministic paused seek t=frame/fps, seeded random, preload. 
+3. Hard QC + assigned judges/selection + approval. Only selected approved source renders full; revalidate at full scale. Actual tool evidence and frame counts, not exit code/duration alone.
+4. FFmpeg software normalize fps/size/SAR/timebase/pixel/color format + exact trim, verify codec packets if stream copy; otherwise concat/re-encode, later xfade. No shell string from AI; typed args, pinned executable. Decode/probe all final frames, metadata, audio length/peak, render clip watchable. Use approved H.264/AAC MP4 encoder if available; alternative user-approved.
+5. Compose master VO/SFX, avoid double-mixing scene audio. SRT/VTT UTF-8, optional burned captions. Temp file, atomic move to user-chosen folder, no overwrite without consent. Final hash+probe+playback, source/manifest/quality/usage export. Full QC defect→scoped repair/new approval, not fake success.
+ 
+## Incremental cache/repair
+Cache = SHA256(canonical IR slice, source + dependencies, bible/style, exact engine/Chromium/FFmpeg/runtime, seed, asset/font hashes, license/policy+profile+phase). No job IDs, no guarantee repeating AI prompt deterministic; preserve actual source/model request provenance. Frame equivalence tolerance across pinned environment tested. Changed input invalidate only descendants via DAG (WORKFLOW); local relative clips reused if only absolute offsets move. Revision-specific gates, reassemble verified winners. Old history retained, GC unreferenced only with retention policy.
+
+## Audio & subtitles
+Approved user VO/asset import or user-selected OpenAI compatible authorized media model; no local inference/other provider. Silent mode explicit if no VO, ask if brief requires. ASR/timestamps from approved remote/user; don't invent alignment, respect Vietnamese terminology/numbers. No default music, no protected music recreated/retrieved; authorized originals/user-owned/permission. Gain targets configurable (e.g. -16 LUFS/-1 dBTP proposal, not universal standard), verify loudness/peak/sample alignment and caption timings. Measured VO drives final duration, invalidate changed scopes, no blind speed-up.
+
+R2: baseline compiler chỉ nhận visual-scene.schema.json đã qua [semantic checks](CONTRACTS.md); chọn adapter theo [repo cards](repos/INDEX.md), không AI raw code/HTML. Render/output worker đóng artifact envelope, timeline verify via frame/source duration and CAS. 
+
+R3.2 final local publication kit only references actually verified output/rights/cover, target-aware gate; no fixed 60s/9:16 universal assumption. Prompt cannot remove third-party watermarks or provenance metadata to fake originality. See FACEBOOK_READINESS.

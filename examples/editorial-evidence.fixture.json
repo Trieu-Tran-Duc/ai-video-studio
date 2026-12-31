@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "kind": "evidence",
+  "artifactId": "fixture-evidence",
+  "projectId": "fixture",
+  "projectRevision": "r1",
+  "stageId": "research",
+  "roleId": "researcher",
+  "taskId": "fixture-task",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "sources": [
+      {
+        "id": "s1",
+        "locator": "fixture:approved-text",
+        "title": "Giả lập - không phải nguồn thật",
+        "publisher": "fixture",
+        "publishedAt": "2026-12-31T00:00:00Z",
+        "retrievedAt": "2026-12-31T00:00:00Z",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "rights": "approved",
+        "independenceGroup": "g1",
+        "freshness": "current",
+        "sourceType": "user-input"
+      }
+    ],
+    "spans": [
+      {
+        "id": "e1",
+        "sourceId": "s1",
+        "locator": "line:1",
+        "excerptOrData": "Ví dụ giả lập: 3²+4²=5².",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "statement": "3²+4²=5²",
+        "classification": "fact",
+        "status": "supported",
+        "evidenceIds": [
+          "e1"
+        ],
+        "uncertainty": null,
+        "asOf": "2026-12-31T00:00:00Z"
+      }
+    ],
+    "unresolvedReason": null
+  }
+}

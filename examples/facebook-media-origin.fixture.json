@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "kind": "media-origin",
+  "recordId": "demo-media-origin",
+  "channelId": "demo-channel",
+  "channelRevision": "r1",
+  "projectId": "demo-project",
+  "projectRevision": "r1",
+  "stageId": "quality",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "targetMediaHash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "phase": "preview",
+    "assets": [
+      {
+        "assetId": "asset1",
+        "assetHash": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "mediaType": "graphic",
+        "origin": "studio-generated",
+        "creatorOrSourceRef": "fixture",
+        "rightsState": "pending",
+        "rightsEvidenceHashes": [],
+        "rightsExpiresAt": null,
+        "sceneIds": [
+          "scene1"
+        ],
+        "synthetic": "ai-generated",
+        "disclosureNeed": "unknown",
+        "watermark": {
+          "state": "unknown",
+          "method": "none",
+          "evidenceHashes": [],
+          "note": "No actual visual inspection"
+        },
+        "transformation": "Original geometric mock"
+      }
+    ],
+    "contributions": [
+      {
+        "id": "v1",
+        "sourceAssetIds": [
+          "asset1"
+        ],
+        "sceneIds": [
+          "scene1"
+        ],
+        "valueAdded": "Original geometric illustration",
+        "category": "original-animation",
+        "evidenceHashes": []
+      }
+    ],
+    "limitations": "Synthetic fixture, no rights or review claimed"
+  }
+}

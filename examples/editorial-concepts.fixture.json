@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "kind": "concepts",
+  "artifactId": "fixture-concepts",
+  "projectId": "fixture",
+  "projectRevision": "r1",
+  "stageId": "direction",
+  "roleId": "innovation-director",
+  "taskId": "fixture-task",
+  "inputHashes": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "payload": {
+    "corpusHash": null,
+    "methodVersion": "v1",
+    "sampleCoverage": "unavailable",
+    "variants": [
+      {
+        "id": "v1",
+        "strategy": "silent-discovery",
+        "premise": "Mảnh ghép hình học",
+        "mechanism": "Visual reveal",
+        "visualOpener": "Các hình vuông di chuyển",
+        "payoff": "Đẳng thức cụ thể",
+        "audienceHypothesis": "Có thể tăng tò mò",
+        "claimIds": [
+          "c1"
+        ],
+        "newValue": "Tổ chức minh họa nguyên bản",
+        "feasibility": "candidate",
+        "similarity": null,
+        "nearestMemoryIds": [],
+        "limitations": "Không có corpus",
+        "components": [
+          {
+            "id": "k1",
+            "kind": "hook",
+            "text": "Ba hình vuông, một phép cộng.",
+            "claimIds": [],
+            "sourceComponentIds": []
+          }
+        ]
+      }
+    ]
+  }
+}

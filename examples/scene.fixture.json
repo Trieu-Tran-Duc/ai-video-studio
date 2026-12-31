@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "projectId": "demo-project",
+  "revision": "fixture-1",
+  "bibleHash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "assets": [],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "durationFrames": 150,
+      "narrative": "Tam giác vuông có hai cạnh góc vuông a,b",
+      "requiredText": [
+        "a",
+        "b",
+        "c"
+      ],
+      "claimRefs": [],
+      "assetIds": [],
+      "characterIds": [],
+      "visualIntent": "Hình học vector nguyên bản",
+      "motionIntent": "Vẽ đường có chủ đích",
+      "transitionOutFrames": 0,
+      "allowedEngineIds": [
+        "hyperframes-candidate"
+      ],
+      "checks": [
+        "right_triangle",
+        "safe_zone",
+        "exact_frames"
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "durationFrames": 300,
+      "narrative": "Diện tích minh họa đẳng thức",
+      "requiredText": [
+        "a² + b² = c²"
+      ],
+      "claimRefs": [],
+      "assetIds": [],
+      "characterIds": [],
+      "visualIntent": "Ba hình vuông tương ứng",
+      "motionIntent": "Giữ hình đủ đọc",
+      "transitionOutFrames": 0,
+      "allowedEngineIds": [
+        "hyperframes-candidate"
+      ],
+      "checks": [
+        "formula_exact",
+        "exact_frames"
+      ]
+    }
+  ]
+}
